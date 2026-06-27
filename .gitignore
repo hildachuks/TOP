@@ -1,0 +1,10 @@
+/node_modules
+/.next
+/out
+/build
+*.log
+npm-debug.log*
+.DS_Store
+.env*
+# Runtime data store (seeded automatically on first run)
+/data/db.json
