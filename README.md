@@ -37,6 +37,10 @@ conversion.
   - **Share** — public link, embed code, and open API endpoints.
 - **Public funnel renderer** (`/f/[slug]`) — the live, phone-framed funnel that
   tracks events and captures leads.
+- **Blog CMS** — write posts in Markdown with a **live side-by-side preview**
+  (`/dashboard/blog`), publish/unpublish with one click, and serve a public
+  blog at `/blog` and `/blog/[slug]`. Perspective has a content blog but no
+  customer-facing CMS; Prism ships one in the product.
 
 The app ships with **seeded demo data** (two live funnels with simulated traffic,
 leads, and an automation) so every screen is useful on first boot.
@@ -69,14 +73,16 @@ Then open:
 app/
   page.jsx                 landing
   dashboard/page.jsx       funnel hub + AI generate
+  dashboard/blog/          blog CMS: list + Markdown editor with live preview
   build/[id]/page.jsx      builder shell (tabs)
   f/[slug]/page.jsx        public funnel renderer
-  api/...                  funnels, leads, events, generate, submit, automations
+  blog/                    public blog: list + [slug] article
+  api/...                  funnels, leads, events, generate, submit, automations, posts
 components/
   FunnelPlayer.jsx         shared phone-framed funnel runtime (preview + live)
   builder/                 Build / Analytics / Leads / Automations / Share tabs
 lib/
-  db.js  seed.js  ai.js  analytics.js  automation.js  funnelKit.js
+  db.js  seed.js  ai.js  analytics.js  automation.js  funnelKit.js  markdown.js
 ```
 
 ## Notes

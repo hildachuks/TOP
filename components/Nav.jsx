@@ -12,6 +12,7 @@ export default function Nav({ cta = true }) {
           <Link href="/#features">Features</Link>
           <Link href="/#compare">vs Perspective</Link>
           <Link href="/#pricing">Pricing</Link>
+          <Link href="/blog">Blog</Link>
           <Link href="/dashboard">Dashboard</Link>
           {cta && <Link href="/dashboard" className="btn">Start free</Link>}
         </div>

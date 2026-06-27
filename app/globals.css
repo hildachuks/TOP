@@ -184,3 +184,31 @@ table.data th { color: var(--muted); font-weight: 600; font-size: 12px; text-tra
 
 .banner { background: linear-gradient(90deg, rgba(108,92,231,.15), rgba(0,210,168,.1)); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; }
 .empty { text-align: center; padding: 60px 20px; color: var(--muted); }
+
+/* ---- Blog ---- */
+.post-cover { height: 160px; border-radius: 14px 14px 0 0; }
+.post-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.post-card .body { padding: 18px 20px 22px; }
+.post-card h3 { font-size: 18px; }
+.post-meta { color: var(--muted); font-size: 13px; }
+.blog-hero { padding: 60px 0 10px; }
+
+.prose { max-width: 720px; margin: 0 auto; font-size: 17px; line-height: 1.7; }
+.prose h2 { font-size: 28px; margin: 1.4em 0 .5em; }
+.prose h3 { font-size: 21px; margin: 1.3em 0 .4em; }
+.prose h4 { font-size: 17px; margin: 1.2em 0 .4em; }
+.prose p { margin: 0 0 1.1em; color: #d7d7e6; }
+.prose ul, .prose ol { margin: 0 0 1.1em; padding-left: 1.3em; color: #d7d7e6; }
+.prose li { margin: .3em 0; }
+.prose a { color: var(--accent-2); text-decoration: underline; }
+.prose code { background: var(--panel-2); padding: 2px 6px; border-radius: 6px; font-size: .9em; }
+.prose pre { background: var(--panel-2); border: 1px solid var(--border); padding: 16px; border-radius: 12px; overflow-x: auto; }
+.prose pre code { background: none; padding: 0; }
+.prose blockquote { border-left: 3px solid var(--accent); margin: 1.2em 0; padding: 4px 0 4px 18px; color: var(--muted); font-style: italic; }
+
+/* CMS editor */
+.cms-editor { display: grid; grid-template-columns: 1fr 1fr; gap: 0; height: calc(100vh - 64px - 60px); }
+.cms-pane { overflow-y: auto; padding: 22px; }
+.cms-pane.left { border-right: 1px solid var(--border); }
+.cms-editor textarea.md { width: 100%; min-height: 420px; font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 14px; line-height: 1.6; resize: vertical; }
+@media (max-width: 880px) { .cms-editor { grid-template-columns: 1fr; height: auto; } .cms-pane.left { border-right: none; border-bottom: 1px solid var(--border); } }

@@ -46,6 +46,7 @@ export default function Dashboard() {
             <p className="muted" style={{ margin: '4px 0 0' }}>Build, launch and optimize mobile funnels.</p>
           </div>
           <div className="row">
+            <Link href="/dashboard/blog" className="btn ghost">📝 Blog CMS</Link>
             <button className="btn secondary" onClick={() => setShowAI((v) => !v)}>✨ Generate with AI</button>
             <button className="btn" onClick={createBlank}>+ New funnel</button>
           </div>
